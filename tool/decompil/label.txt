@@ -1,3 +1,0 @@
-0000:028F    dummy
-0000:02FD    aaaaaaa
-
